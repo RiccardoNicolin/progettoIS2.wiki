@@ -5,3 +5,6 @@ Carbone Ettore
 Masera Leonardo  
 Nicolin Riccardo  
 
+Definition of Done:  
+
+
