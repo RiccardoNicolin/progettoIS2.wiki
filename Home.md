@@ -6,5 +6,9 @@ Masera Leonardo
 Nicolin Riccardo  
 
 Definition of Done:  
-
+- Il codice è completo e funzionante rispetto alla richiesta
+- Il codice non presenta bug o casi di funzionalità fallace, o ne presenta in misura accettabile
+- Il codice è commentanto adeguatamente
+- Il codice è stato rivisto da almeno 2 membri del gruppo
+- Il codice è stato correttamente inserito nel programma principale e sono stati risolti eventuali problemi nati da tale operazione
 
