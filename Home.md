@@ -5,6 +5,8 @@ Carbone Ettore
 Masera Leonardo  
 Nicolin Riccardo  
 
+Sprint Backlog: https://docs.google.com/spreadsheets/d/1uiF9YwkwFRcNMnHyZtZD0MlIGNuvynC8UjDMl4SvZkA/edit?usp=sharing
+
 Definition of Done:  
 - Il codice è completo e funzionante rispetto alla richiesta
 - Il codice non presenta bug o casi di funzionalità fallace, o ne presenta in misura accettabile
