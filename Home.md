@@ -5,12 +5,18 @@ Carbone Ettore
 Masera Leonardo  
 Nicolin Riccardo  
 
-Sprint Backlog: https://docs.google.com/spreadsheets/d/1uiF9YwkwFRcNMnHyZtZD0MlIGNuvynC8UjDMl4SvZkA/edit?usp=sharing
+Sprint Backlog
+>  https://docs.google.com/spreadsheets/d/1uiF9YwkwFRcNMnHyZtZD0MlIGNuvynC8UjDMl4SvZkA/edit?usp=sharing
 
 Definition of Done:  
-- Il codice è completo e funzionante rispetto alla richiesta
-- Il codice non presenta bug o casi di funzionalità fallace, o ne presenta in misura accettabile
-- Il codice è commentanto adeguatamente
-- Il codice è stato rivisto da almeno 2 membri del gruppo
-- Il codice è stato correttamente inserito nel programma principale e sono stati risolti eventuali problemi nati da tale operazione
+> Il codice è completo e funzionante rispetto alla richiesta
+>  Il codice non presenta bug o casi di funzionalità fallace, o ne presenta in misura accettabile
+>  Il codice è commentanto adeguatamente
+>  Il codice è stato rivisto da almeno 2 membri del gruppo
+>  Il codice è stato correttamente inserito nel programma principale e sono stati risolti eventuali problemi nati da tale operazione
+
+Metodologia di workflow:
+> Abbiamo deciso di il "git feature branch workflow", quindi un branch dedicato ad ogni feature e poi abiamo eseguito il merge con il main
+
+
 
