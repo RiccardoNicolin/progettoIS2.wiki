@@ -26,12 +26,13 @@ Metodologia di workflow:
 > Abbiamo deciso di il "git feature branch workflow", quindi un branch dedicato ad ogni feature e poi abiamo eseguito il merge con il main
 
 Commenti sullo sprint:
->Dinamiche di gruppo:
+> Dinamiche di gruppo:
 > > Ci siamo organizzati per sentirci giornalmente per aggiornarci con i nostri progressi, ma alcune volte non abbiamo fatto un daily scrum ma delle
 > > sessioni più lunghe per aiutarci a sistemare eventuali bug o errori di codice.
 > > Durante i daily scrum sono emersi alcuni problemi relativi a dei bug e durante la gestione di alcune parti di codice abbiuamo avuto problemi relativi
 > > all'uniformità del codice (es. nomi di variabili usate in più file o standard di nomenclatura) che abbiamo risolto facilmente parlando tra di noi.
 > > Abbaimo usato principalmente telegram per organizzare i daily scrum e il ritmo di lavoro, mentre per parlarci abbiamo usato principalmente Discord.
+
 > Altre problematiche emerse:
 > > Abbiamo avuto alcuni problemi nell'imparare a usare strumenti che noi non abbiamo mai usato (principalmente nessuno di noi aveva un'esperienza
 > > pregressa di git)
