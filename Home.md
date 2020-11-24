@@ -15,6 +15,13 @@ Definition of Done:
 >  Il codice è stato rivisto da almeno 2 membri del gruppo
 >  Il codice è stato correttamente inserito nel programma principale e sono stati risolti eventuali problemi nati da tale operazione
 
+Organizzazione Repository:
+> Tutti i file necessari all'UI sono nella cartella "public"
+> La cartella "VisualizeAPI" contiene i file per avviare il server ("server.js") e un middleware ("app.js").
+> "VisualizeAPI" contiene 1 sottocartella ("api") la quale per ora è vuota tranne che per una sottocartella ("routes") che contiene i file che implementano i vari metodi REST della nostra applicazione.
+> Tutti i file necessari al testing sono nella cartella "test"
+> I file relativi al DB sono nella cartella principale, iniseme ai file di configurazione dei vari servizi esterni (Travis CI e Heroku), i file di package e il file con la definizione delle API.
+
 Metodologia di workflow:
 > Abbiamo deciso di il "git feature branch workflow", quindi un branch dedicato ad ogni feature e poi abiamo eseguito il merge con il main
 
