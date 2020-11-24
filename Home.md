@@ -44,6 +44,11 @@ How To Demo:
 > > * Clonare la repository git in locale (git clone https://github.com/RiccardoNicolin/progettoIS2.git)
 > > * Nella cartella "ProgettoIS2" eseguire il comando "npm install" per installare tutti i moduli necessari al funzionamento dell'applicazione
 > > * Eseguire il comando "node ./VisualizaAPI/server.js" per avviare l'applicazione: nella console compare il link a "hhtp://localhost:3000/" dove si può vedere l'UI dell'applicazione.
+> In Heroku
+> > Aprire l'applicazione in Heroku seguendi il link "https://secret-retreat-87773.herokuapp.com/"
+> Una volta aperta l'applicazione
+
+
 
 
 
