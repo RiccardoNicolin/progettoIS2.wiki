@@ -22,6 +22,9 @@ Organizzazione Repository:
 > Tutti i file necessari al testing sono nella cartella "test"
 > I file relativi al DB sono nella cartella principale, iniseme ai file di configurazione dei vari servizi esterni (Travis CI e Heroku), i file di package e il file con la definizione delle API.
 
+Schema Architettura:
+[[/images/Architecture_ver_alt(2)1024_1.jpg]]
+
 Metodologia di workflow:
 > Abbiamo deciso di il "git feature branch workflow", quindi un branch dedicato ad ogni feature e poi abiamo eseguito il merge con il main
 
