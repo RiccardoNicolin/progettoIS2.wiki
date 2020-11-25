@@ -57,6 +57,14 @@ How To Demo:
 > > * Per eseguire i test segnati nel documento linkato sotto Testing eseguire il comando "npm run test".
 > In Heroku
 > > Aprire l'applicazione in Heroku seguendi il link "https://secret-retreat-87773.herokuapp.com/"
+> DEMO UI
+> > Nella Home Page è presente un input testuale per cercare serie attraverso il nome completo (Per avvaire la ricerca bisogna premere il bottone "SEARCH", premere invio da tastiera non funziona). 
+> >  Il risultato comparirà sotto la barra in forma di Link alla serie
+> > Premendo il link "REGISTER" si verrà indirizzati a una pagina contenente un form per inserire i propri dati (ogni utente deve avere sia username che email unici).
+> > Nella pagina Home sono presenti dei link alle 2 serie di default.
+> > Aprendo un link a una serie si viene reindirizzati alla pagina con i dettagli della serie, dove è possibile aggiungere un voto premendo i bottoni con un numero.
+> > Premendo "New Comment" comparirà un form per inserire un commento (bisogna compilare entrambi i campi)
+> > Commenti, Voti e utenti creati scompaiono una volta chiuso il browser, visto che dobbiamo ancora implementare un DB tramite MongoDB.
 
 Sprint 1 Review:
 > Abbiamo finito 3 user story su 6, mentre una 4 è stata iniziata ma non finita, con un efficienza di circa 70% delle ore preventivate.
