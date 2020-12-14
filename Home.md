@@ -49,25 +49,6 @@ Testing:
 Heroku:
 > https://secret-retreat-87773.herokuapp.com/
 
-How To Demo:
-> In Locale:
-> > * Clonare la repository git in locale (git clone https://github.com/RiccardoNicolin/progettoIS2.git)
-> > * Nella cartella "ProgettoIS2" eseguire il comando "npm install" per installare tutti i moduli necessari al funzionamento dell'applicazione (express, bcrypt, jest, superagent, supertest)
-> > * Eseguire il comando "node ./VisualizaAPI/server.js" per avviare l'applicazione: nella console compare il link a "hhtp://localhost:3000/" dove si può vedere l'UI dell'applicazione.
-> > * Per eseguire i test segnati nel documento linkato sotto Testing eseguire il comando "npm run test".
-
-> In Heroku
-> > Aprire l'applicazione in Heroku seguendi il link "https://secret-retreat-87773.herokuapp.com/"
-
-> DEMO UI
-> > Nella Home Page è presente un input testuale per cercare serie attraverso il nome completo (Per avvaire la ricerca bisogna premere il bottone "SEARCH", premere invio da tastiera non funziona). 
-> >  Il risultato comparirà sotto la barra in forma di Link alla serie
-> > Premendo il link "REGISTER" si verrà indirizzati a una pagina contenente un form per inserire i propri dati (ogni utente deve avere sia username che email unici).
-> > Nella pagina Home sono presenti dei link alle 2 serie di default.
-> > Aprendo un link a una serie si viene reindirizzati alla pagina con i dettagli della serie, dove è possibile aggiungere un voto premendo i bottoni con un numero.
-> > Premendo "New Comment" comparirà un form per inserire un commento (bisogna compilare entrambi i campi)
-> > Commenti, Voti e utenti creati scompaiono una volta chiuso il browser, visto che dobbiamo ancora implementare un DB tramite MongoDB.
-
 Sprint 1 Review:
 > Abbiamo finito 3 user story su 6, mentre una 4 è stata iniziata ma non finita, con un efficienza di circa 70% delle ore preventivate.
 > Le user story mancanti e quella iniziata verranno implementate durante il secondo sprint, così come verrà reimplemetato il DB.
