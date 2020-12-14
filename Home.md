@@ -23,7 +23,7 @@ Organizzazione Repository:
 > I file relativi al DB sono nella cartella principale, iniseme ai file di configurazione dei vari servizi esterni (Travis CI e Heroku), i file di package e il file con la definizione delle API.
 
 Schema Architettura:
-![](https://cdn.discordapp.com/attachments/765913748488847391/788062996773339146/Architettura_IS2.pdf)
+![](https://cdn.discordapp.com/attachments/765913748488847391/788064144666525746/Architettura_IS2_page-0001.jpg)
 Metodologia di workflow:
 > Abbiamo deciso di il "git feature branch workflow", quindi un branch dedicato ad ogni feature e poi abiamo eseguito il merge con il main
 
