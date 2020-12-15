@@ -49,7 +49,7 @@ Testing:
 Heroku:
 > https://secret-retreat-87773.herokuapp.com/
 
-Sprint 1 Review:
+Sprint 1 Retrospective:
 > Abbiamo finito 3 user story su 6, mentre una 4 è stata iniziata ma non finita, con un efficienza di circa 70% delle ore preventivate.
 > Le user story mancanti e quella iniziata verranno implementate durante il secondo sprint, così come verrà reimplemetato il DB.
 > Probabilmente parte del materiale previsto per il primo sprint e non completato è dovuto al fatto che abbiamo avuto delle difficoltà ad imparare ad usare le tecnologie necessarie.
